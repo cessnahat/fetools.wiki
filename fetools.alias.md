@@ -23,4 +23,4 @@
   AliasCommands factory function. Gets alias commands from the string *text* (if in VRC/vSTARS/vERAM format).
 
 - ### load(*file_obj*)
-  AliasCommands factory function. Calls `loads(file_obj.read())` and returns the resultant AliasCommands object.
+  AliasCommands factory function. Calls `loads(file_obj.read())` and returns the returned AliasCommands object.
