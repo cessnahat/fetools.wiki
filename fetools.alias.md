@@ -17,7 +17,7 @@
     Calls `AliasCommands.dumps(client)` and writes the output to *file_obj* (must be an open file object).
 
   - ### AliasCommands.\_dumpxml()
-    Returns the aliases in the vSTARS/vERAM format as an `xml.etree.ElementTree.Element` python object (in the vSTARS/vERAM format).
+    Returns the aliases in the vSTARS/vERAM format as an `xml.etree.ElementTree.Element` python object.
 
 - ### loads(*text*)
   AliasCommands factory function. Gets alias commands from the string *text* (if in VRC/vSTARS/vERAM format).
