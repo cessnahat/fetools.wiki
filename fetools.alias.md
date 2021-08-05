@@ -9,8 +9,10 @@
   '.msg $aircraft Shalom!'
   >>> del ac["goodbye"]  # Remove an alias
   ```
+
   - ### AliasCommands.items(), AliasCommands.keys(), AliasCommands.values()
-    Does the same thing as a dictionary's items(), keys(), and values() methods..
+    Does the same thing as a dictionary's items(), keys(), and values() methods.
+
   - ### AliasCommands.dumps(*client*)
     Outputs a string representation of AliasCommands. *client* must be either `"vrc"`, `"vstars"`, or `"veram"`.
 
