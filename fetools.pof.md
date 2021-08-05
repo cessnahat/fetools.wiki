@@ -2,7 +2,7 @@
   Object to store and manipulate POF positions. (See www.asrc.info/ASRC%20Documentation/Configuration.html)
 
   - ### Positions.add(*name, rname, freq, secid, artstag, callprefix, callsuffix, line1, line2, lsquawk, hsquawk*)
-    Add/store a new position.
+    Adds/stores a new position.
     - *name* : the position's name
     - *rname* : the position's name on the radio. Setting this to "-" will set it to be the same as *name*
     - *freq* : the position's radio frequency
@@ -16,7 +16,7 @@
     - *hsquawk* : the highest squawk code allocated to the position
 
   - ### Positions.set(*name, \*\*kwargs*)
-    Update/set specific value(s) of a position. For example, here we change the frequency:
+    Updates/sets specific value(s) of a position. For example, here we change the frequency:
     ```python
     >>> pos.get("San Carlos Tower", "freq")
     '118.600'
@@ -27,16 +27,28 @@
     Valid kwargs are `name`, `rname`, `freq`, `secid`, `callprefix`, `callsuffix`, `line1`, `line2`, `lsquawk`, `hsquawk`.
 
   - ### Positions.rename(*old, new*)
-    Rename a position.
+    Renames a position.
 
   - ### Positions.get(*name, attrib*)
-    Get an entire position or one of its values. *attrib* is optional. When *attrib* is specified, only that value will be returned. Otherwise, a dictionary representation of the position will be returned. Valid *attrib*s are `'name'`, `'rname'`, `'freq'`, `'secid'`, `'callprefix'`, `'callsuffix'`, `'line1'`, `'line2'`, `'lsquawk'`, and `'hsquawk'`. The dictionary's keys are the same.
+    Gets an entire position or one of its values. *attrib* is optional. When *attrib* is specified, only that value will be returned. Otherwise, a dictionary representation of the position will be returned. Valid *attrib*s are `'name'`, `'rname'`, `'freq'`, `'secid'`, `'callprefix'`, `'callsuffix'`, `'line1'`, `'line2'`, `'lsquawk'`, and `'hsquawk'`. The dictionary's keys are the same.
 
   - ### Positions.remove(*name*)
-    Remove a position.
+    Removes a position.
 
   - ### Positions.positions()
-    Return a list of all positions (names).
+    Returns a list of all positions (names).
 
   - ### Positions.dumps(*client*)
-    Return a string representation of Positions. *client* must be either `'vrc'`, `'vstars'`, or `'veram'`.
+    Returns a string representation of Positions. *client* must be either `'vrc'`, `'vstars'`, or `'veram'`.
+
+  - ### Positions.dump(*file, client*)
+    Calls `Positions.dumps(client)` and writes the output to *file*. *file* can be a file name (string) or a file-like object.
+
+  - ### Positions._dumpxml()
+    Returns the positions in the vSTARS/vERAM format as an `xml.etree.ElementTree.Element` python object.
+
+- ### loads(*text*)
+  Positions factory function. Get positions from the string *text* (must be in VRC or vSTARS/vERAM format).
+
+- ### load(*file*)
+  Positions factory function. Calls Positions.loads and passes in the contents of *file*. *file* can be a file name (string) or a file-like object.
