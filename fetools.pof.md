@@ -51,4 +51,4 @@
   Positions factory function. Get positions from the string *text* (must be in VRC or vSTARS/vERAM format).
 
 - ### load(*file*)
-  Positions factory function. Calls Positions.loads and passes in the contents of *file*. *file* can be a file name (string) or a file-like object.
+  Positions factory function. Calls `Positions.loads` and passes in the contents of *file*. *file* can be a file name (string) or a file-like object.
