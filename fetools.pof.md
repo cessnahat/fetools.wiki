@@ -18,11 +18,9 @@
   - ### Positions.set(*name, \*\*kwargs*)
     Updates/sets specific value(s) of a position. For example, here we change the frequency:
     ```python
-    >>> pos.get("San Carlos Tower", "freq")
-    '118.600'
+    # San Carlos Tower = 118.600
     >>> pos.set("San Carlos Tower", freq=119.0)
-    >>> pos.get("San Carlos Tower", "freq")
-    '119.000'
+    # San Carlos Tower = 119.000
     ```
     Valid kwargs are `name`, `rname`, `freq`, `secid`, `callprefix`, `callsuffix`, `line1`, `line2`, `lsquawk`, `hsquawk`.
 
